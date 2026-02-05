@@ -1,0 +1,6 @@
+/Users/user/Desktop/API Automation/src/test/java/com/company/gorest/base/BaseTest.java
+/Users/user/Desktop/API Automation/src/test/java/com/company/gorest/client/UserApiClient.java
+/Users/user/Desktop/API Automation/src/test/java/com/company/gorest/models/User.java
+/Users/user/Desktop/API Automation/src/test/java/com/company/gorest/tests/UserCrudTest.java
+/Users/user/Desktop/API Automation/src/test/java/com/company/gorest/utils/ConfigReader.java
+/Users/user/Desktop/API Automation/src/test/java/com/company/gorest/utils/TestDataUtil.java

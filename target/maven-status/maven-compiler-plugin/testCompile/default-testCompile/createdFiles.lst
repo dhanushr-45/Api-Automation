@@ -1,0 +1,6 @@
+com/company/gorest/tests/UserCrudTest.class
+com/company/gorest/utils/TestDataUtil.class
+com/company/gorest/models/User.class
+com/company/gorest/utils/ConfigReader.class
+com/company/gorest/client/UserApiClient.class
+com/company/gorest/base/BaseTest.class

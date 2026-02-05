@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="4.215" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="gopherProxySet" value="false"/>
+    <property name="awt.toolkit" value="sun.lwawt.macosx.LWCToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value=""/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/user/Desktop/API Automation/target/test-classes:/Users/user/Desktop/API Automation/target/classes:/Users/user/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/user/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/user/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/user/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/user/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/user/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/user/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/user/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/user/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/user/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/user/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/user/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/user/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/user/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/user/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/user/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/user/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/user/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/user/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/user/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/user/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-11.0.22.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/user/Desktop/API Automation/target/surefire/surefirebooter-20260205161348420_3.jar /Users/user/Desktop/API Automation/target/surefire 2026-02-05T16-13-48_332-jvmRun1 surefire-20260205161348420_1tmp surefire_0-20260205161348420_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/user/Desktop/API Automation/target/test-classes:/Users/user/Desktop/API Automation/target/classes:/Users/user/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/user/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/user/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/user/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/user/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/user/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/user/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/user/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/user/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/user/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/user/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/user/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/user/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/user/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/user/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/user/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/user/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/user/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/user/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar:/Users/user/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar:/Users/user/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/user"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-01-16"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-11.0.22.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/user/Desktop/API Automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.CGraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="/Users/user/Desktop/API Automation/target/surefire/surefirebooter-20260205161348420_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="11.0.22+7"/>
+    <property name="user.name" value="user"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-11.0.22+7"/>
+    <property name="localRepository" value="/Users/user/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/20/sgg8mhw909g1qgz6ts1jc7dh0000gp/T/"/>
+    <property name="java.version" value="11.0.22"/>
+    <property name="user.dir" value="/Users/user/Desktop/API Automation"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.lwawt.macosx.CPrinterJob"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="java.library.path" value="/Users/user/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="11.0.22+7"/>
+    <property name="java.specification.maintenance.version" value="2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="55.0"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+  </properties>
+  <testcase name="createUser" classname="com.company.gorest.tests.UserCrudTest" time="1.716">
+    <system-out><![CDATA[
+===== CREATE USER =====
+Request Payload: test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com
+Request method:	POST
+Request URI:	https://gorest.co.in/public/v2/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 9fef14ebc2627c0111aba2f988eafb6c209a7e4c066ab8b716684eacd88be9d7
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "name": "Test User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+HTTP/1.1 201 Created
+Date: Thu, 05 Feb 2026 10:43:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 128
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"fa1100590e63481c409dca480991d773"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+location: https://gorest.co.in/public/v2/users/8358773
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 86
+x-ratelimit-reset: 1
+x-request-id: af5fe3fb-6414-4647-88af-f3a8968dd085
+x-runtime: 0.077151
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2B7%2FUBCXxTqdlOjwodTdXwblh15krK4i7c1YGBrzwpXu9YpO3NWeLvybjlAPmb1II%2BkBDyPcoKYC5AtusmLFicc5pK2rzEa1bULp0vA%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9c91cf206ea1ce13-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8358773,
+    "name": "Test User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+Created User ID: 8358773
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="getUser" classname="com.company.gorest.tests.UserCrudTest" time="0.456">
+    <system-out><![CDATA[
+===== GET USER =====
+Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users/8358773
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 9fef14ebc2627c0111aba2f988eafb6c209a7e4c066ab8b716684eacd88be9d7
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "name": "Test User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+HTTP/1.1 200 OK
+Date: Thu, 05 Feb 2026 10:43:51 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"fa1100590e63481c409dca480991d773"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 89
+x-ratelimit-reset: 1
+x-request-id: dde67f99-52e0-4266-bc48-d684fef4c1e6
+x-runtime: 0.055458
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=caZCYf4xJchYMIVvMx%2Fqpcq54FNf7Y0hwV2upt4ftPs65KWe5KY5X00slYBN9c2y4RSad03D7HY4MyY%2FxpFUSxqbGqKQVUrVX5K0fg%3D%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9c91cf25cc58dc13-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8358773,
+    "name": "Test User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+Fetched Email: test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com
+]]></system-out>
+  </testcase>
+  <testcase name="updateUser" classname="com.company.gorest.tests.UserCrudTest" time="0.327">
+    <system-out><![CDATA[
+===== UPDATE USER =====
+Request method:	PUT
+Request URI:	https://gorest.co.in/public/v2/users/8358773
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 9fef14ebc2627c0111aba2f988eafb6c209a7e4c066ab8b716684eacd88be9d7
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "name": "Updated User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+HTTP/1.1 200 OK
+Date: Thu, 05 Feb 2026 10:43:51 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+etag: W/"e95f6f583d39187065eb59197116e752"
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 89
+x-ratelimit-reset: 2
+x-request-id: d415863f-33eb-439c-8f30-28e158a99b46
+x-runtime: 0.071863
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=oht17enOkNPjmGNe29Wk%2FUyuUhFaKu58fAaIvt0pDwyTU4o1xTKzST3zrRdZGaqO%2Fh8cE8RIsITYkMLQ%2BXXoSplZTchGhbmm7daHxw%3D%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9c91cf289b8afd7d-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "name": "Updated User",
+    "gender": "male",
+    "status": "active",
+    "id": 8358773
+}
+Updated Name Verified
+]]></system-out>
+  </testcase>
+  <testcase name="deleteUser" classname="com.company.gorest.tests.UserCrudTest" time="0.33">
+    <system-out><![CDATA[
+===== DELETE USER =====
+Request method:	DELETE
+Request URI:	https://gorest.co.in/public/v2/users/8358773
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 9fef14ebc2627c0111aba2f988eafb6c209a7e4c066ab8b716684eacd88be9d7
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "name": "Updated User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+HTTP/1.1 204 No Content
+Date: Thu, 05 Feb 2026 10:43:52 GMT
+Connection: keep-alive
+Cache-Control: no-cache
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 88
+x-ratelimit-reset: 2
+x-request-id: 5f2fd327-10a4-483d-b315-191a88de6b6e
+x-runtime: 0.083961
+x-xss-protection: 0
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=O198EzqmN0Ev7OF9LLev%2BZ1P%2FyXMej%2Frl%2BkLYTD0B54wNIiWSC%2BYFNdtT5g7S%2FZKX5nQ8jYmJkfLQZL%2Bq2WZW3%2FJ6hWrUkp1BKRoOg%3D%3D"}]}
+Server: cloudflare
+CF-RAY: 9c91cf2a8f4581f8-SIN
+alt-svc: h3=":443"; ma=86400
+User deleted successfully
+]]></system-out>
+  </testcase>
+  <testcase name="verifyDeletedUser" classname="com.company.gorest.tests.UserCrudTest" time="0.531">
+    <system-out><![CDATA[
+===== VERIFY USER DELETION =====
+Request method:	GET
+Request URI:	https://gorest.co.in/public/v2/users/8358773
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer 9fef14ebc2627c0111aba2f988eafb6c209a7e4c066ab8b716684eacd88be9d7
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "name": "Updated User",
+    "email": "test_00ac453e-9a73-47d8-9868-9cb11fb9c48e@mail.com",
+    "gender": "male",
+    "status": "active"
+}
+HTTP/1.1 404 Not Found
+Date: Thu, 05 Feb 2026 10:43:52 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: no-cache
+feature-policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+referrer-policy: strict-origin-when-cross-origin
+vary: Origin
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 90
+x-ratelimit-remaining: 87
+x-ratelimit-reset: 3
+x-request-id: 3a8d28b9-5b95-4359-8b52-26326bb8e4fb
+x-runtime: 0.047270
+x-xss-protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GpbnCy9kWRLUOQ8sDyPZhAcKqeMQqXY5ZINS%2FKaC%2Bgzcxploqnv26162zXXukOysWBo4sIqn5I7i6Tzb9KRkuBXMcthlDMbqr3hgYQ%3D%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 9c91cf2cbd94a069-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "message": "Resource not found"
+}
+Verified user no longer exists
+]]></system-out>
+  </testcase>
+</testsuite>
